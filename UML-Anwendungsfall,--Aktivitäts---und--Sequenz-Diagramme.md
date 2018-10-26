@@ -1,4 +1,4 @@
-# Lösungen zum 1. Übungsblatt: UML-Anwendungsfall-, Aktivitäts- und Sequenz-Diagramme
+# Lösungen zum 2. Übungsblatt: UML-Anwendungsfall-, Aktivitäts- und Sequenz-Diagramme
 ## Aufgabe 1
 ## Aufgabe 3
 ## Aufgabe 4
