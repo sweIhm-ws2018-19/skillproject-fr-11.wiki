@@ -4,6 +4,7 @@
 ![Aufgabe 3 Diagramm](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-11/master/02UML/Aufgabe3.png)
 ## Aufgabe 4
 ## Aufgabe 6
+![Aufgabe 6 Diagramm](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-11/master/02UML/ex6.png)
 ## Aufgabe 7
 ![Aufgabe 7 Diagramm](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-11/master/02UML/ex7.png)
 ## Aufgabe 8
