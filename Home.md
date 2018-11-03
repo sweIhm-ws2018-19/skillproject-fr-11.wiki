@@ -1,3 +1,3 @@
 # Welcome to the skillproject-fr-11 wiki!
 ## Systemidee
-Der Alexa Skill "MVG Fahrinfo" soll durch Spracheingabe eines Stationsnamen die Abfahrtszeiten der zughörigen Station in der nächsten halben Stunde ausgeben. Außerdem soll der Benutzer die Möglichkeit haben Stationen als Favoriten mit Favoritennamen zu speichern und diese mit den zugehörigen Abfahrtszeiten auf Abfrage mit Angabe des Favoritennamen auszugeben. 
+Der Alexa Skill "MVG Fahrinfo" soll durch Spracheingabe ermöglichen zuvor gespeicherte Reiseziele wie z.B. die Pendelstrecken zur Arbeit auf Verspätungen oder andere Meldungen hin zu überprüfen. Zusätzlich sollen nach Spracheingabe eines Stationsnamen die Abfahrtszeiten der zughörigen Station in der nächsten halben Stunde ausgegeben werden. Außerdem soll der Benutzer die Möglichkeit haben Stationen als Favoriten mit Favoritennamen zu speichern und diese mit den zugehörigen Abfahrtszeiten auf Abfrage mit Angabe des Favoritennamen auszugeben. 
