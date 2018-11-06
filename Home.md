@@ -1,3 +1,3 @@
 # Welcome to the skillproject-fr-11 wiki!
 ## Systemidee
-Der Alexa Skill "Hypershop" soll eine Einkaufsliste speziell für Lebensmittel bereitstellen. Dazu soll es eine Möglichkeit geben, eine Einkaufsliste mit dem Produkt und der Menge zu erstellen und diese bei Bedarf wieder auszugeben.
+Der Alexa Skill "Hypershop" soll eine Einkaufsliste speziell für Lebensmittel bereitstellen. In diese Einkaufsliste sollen Rezepte hinzugefügt werden können. Dabei enthalten Rezepte mehrere Produkte mit einer Mengenangabe. Bei einem Einkauf soll die Einkaufsliste mit den Produkten und Mengen ausgegben werden können.
