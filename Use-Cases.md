@@ -8,7 +8,7 @@
 ![seng1-ex-tab3](https://user-images.githubusercontent.com/43847839/48402403-df412a80-e72b-11e8-9d01-9a2a7e9800db.png)
 
 ## Rezept löschen
-![seng1-ex-tab4](https://user-images.githubusercontent.com/43847839/48402404-df412a80-e72b-11e8-856c-3af4bfe3e3b8.png)
+![04](https://user-images.githubusercontent.com/43847839/48504670-a9906480-e845-11e8-88ce-c4ca3dbad726.png)
 
 ## Rezept bearbeiten
 ![seng1-ex-tab5](https://user-images.githubusercontent.com/43847839/48402405-dfd9c100-e72b-11e8-90d6-c290e0fd952f.png)
@@ -20,7 +20,7 @@
 ![seng1-ex-tab7](https://user-images.githubusercontent.com/43847839/48402407-dfd9c100-e72b-11e8-88b9-20d2964f770f.png)
 
 ## Zutat zu Einkaufsliste hinzufügen
-![seng1-ex-tab8](https://user-images.githubusercontent.com/43847839/48402408-dfd9c100-e72b-11e8-8d9f-8dfed7177c0b.png)
+![08](https://user-images.githubusercontent.com/43847839/48504738-ca58ba00-e845-11e8-98bd-e71077629d7b.png)
 
 ## Zutat von Einkaufsliste entfernen
 ![seng1-ex-tab9](https://user-images.githubusercontent.com/43847839/48402409-e0725780-e72b-11e8-8dcf-2677f350e16c.png)
