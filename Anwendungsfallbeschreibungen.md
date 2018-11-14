@@ -4,7 +4,7 @@
 ## Rezept ausgeben
 ![seng1-ex-tab2](https://user-images.githubusercontent.com/43847839/48402401-df412a80-e72b-11e8-87b8-f94d7ac7dba7.png)
 
-## Rezepte augeben
+## Rezepte ausgeben
 ![seng1-ex-tab3](https://user-images.githubusercontent.com/43847839/48402403-df412a80-e72b-11e8-9d01-9a2a7e9800db.png)
 
 ## Rezept löschen
