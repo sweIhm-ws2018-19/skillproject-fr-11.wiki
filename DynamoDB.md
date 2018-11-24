@@ -59,3 +59,16 @@ awseducate -> Go to classroom (vocareum) -> Account Details
 Das Problem dabei ist, dass sich diese bei der Educate Version ändern.
 
 Auch der Versuch, einen extra IAM user anzulegen wie unter [AWS-link](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html#cli-quick-configuration) beschrieben, scheitert an den Berechtigungen.
+
+## 3. Arbeiten mit DynamoDB in java
+[AWS-doc](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GettingStarted.Java.html)
+
+Dabei sind mit dem AWS SDK, welches in der `POM.xml` als dependency eingetragen ist, grundsätzlich mehrere Möglichkeiten gegeben: [AWS-doc](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Programming.SDKs.Interfaces.html)
+
+Da jeder Nutzer auf die selbe Datenbank zugreift, ist es wichtig, dass jeder Nutzer nur auf seine persönlichen Daten zugriff hat. Dies könnte mit einem Attribut in der Datenbank erreicht werden, das die user-id des Nutzers speichert. Diese user-id ist einmalig und gebunden an den Amazon-Account des jeweiligen Nutzers. In java kann sie abgefragt werden mit 
+```
+HandlerInput input;
+...
+String userId = input.getRequestEnvelope().getSession().getUser().getUserId();
+```
+(ungetestet)
