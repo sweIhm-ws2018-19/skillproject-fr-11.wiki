@@ -1,0 +1,50 @@
+# Erste Versuche
+## 1. DynamoDB auf localhost
+### 1.1 Installieren von AWS-cli
+
+[AWS-doc](https://docs.aws.amazon.com/cli/latest/userguide/awscli-install-linux.html)
+
+* `pip3 install awscli --upgrade --user`
+* Der Befehl `aws` befindet sich in `~/.local/bin`. Falls sich der Pfad noch nicht im `$PATH` (Suchpfad für executables) befinden, beispielsweise folgende Zeilen in `~/.profile` anhängen:
+```
+if [ -d "$HOME/.local/bin" ] ; then
+    PATH="$HOME/.local/bin:$PATH"
+fi
+```
+und `source ~/.profile` ausführen.
+
+Testen, ob `aws` gefunden wird: `aws --version`
+### 1.2 Herunterladen von Downloadable DynamoDB für localhost (Alternativen: Maven/Docker):
+
+[Download+Doc Link](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.DownloadingAndRunning.html)
+
+1. Entpacken
+2. In das Directory gehen und `java -Djava.library.path=./DynamoDBLocal_lib -jar DynamoDBLocal.jar -sharedDb` ausführen (starten von DynamoDB)
+
+### 1.3 Konfigurieren von AWS-cli
+`aws configure` ausführen ([AWS-Doc](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html)): 
+
+Zunächst werden dort dummy Eingaben gemacht, später müssten hier die korrekten keys engegeben werden
+
+Wichtig: Konfiguration der `region` für den Zugriff auf die DynamoDB
+1. AWS Access Key ID: `fakeMyKeyId`
+1. AWS Secret Access Key: `fakeSecretAccessKey` 
+1. Default region name: `us-east-1`
+1. Default output format: `<enter>`
+### 1.4 Testen der DynamoDB
+[AWS-doc](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Tools.CLI.html)
+
+Dabei wird an jeden Befehl, der später auf der Production DB ausgeführt werden würde, ein `--endpoint-url http://localhost:8000` angehängt (Verbindung mit der DynamoDB auf localhost)
+1. `aws dynamodb list-tables --endpoint-url http://localhost:8000` sollte eine leere Liste zurückgeben
+2. Create table ([AWS-doc](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/WorkingWithTables.Basics.html#WorkingWithTables.Basics.CreateTable))
+```
+aws dynamodb create-table --endpoint-url http://localhost:8000 \
+ --table-name test \
+ --attribute-definitions AttributeName=user_id,AttributeType=S \
+ --key-schema AttributeName=user_id,KeyType=HASH \
+ --provisioned-throughput ReadCapacityUnits=1,WriteCapacityUnits=1
+```
+dabei ist das Attribut `user_id` vom Typ `S` (String) und ist ein `HASH` key (Primary Key). Die throughput Definitionen beschreiben dabei die Menge an Daten, die pro Sekunden geschrieben/gelesen werden dürfen (maximal sind 5 Einheiten mit dem Educate Account möglich)
+
+3. Ein erneutes Ausführen von `aws dynamodb list-tables --endpoint-url http://localhost:8000` sollte nun einen Eintrag anzeigen.
+
