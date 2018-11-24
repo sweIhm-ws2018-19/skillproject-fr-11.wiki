@@ -48,3 +48,14 @@ dabei ist das Attribut `user_id` vom Typ `S` (String) und ist ein `HASH` key (Pr
 
 3. Ein erneutes Ausführen von `aws dynamodb list-tables --endpoint-url http://localhost:8000` sollte nun einen Eintrag anzeigen.
 
+## 2. DynamoDB auf AWS
+### 2.1 Konfiguration
+[AWS-doc](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html)
+
+Die AWS credentials können wie auf [AWS-link](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html#config-settings-and-precedence) beschrieben, mit einem der vorgeschlagenen Wege eingetragen werden. Die Credentials finden sich dabei unter 
+
+awseducate -> Go to classroom (vocareum) -> Account Details
+
+Das Problem dabei ist, dass sich diese bei der Educate Version ändern.
+
+Auch der Versuch, einen extra IAM user anzulegen wie unter [AWS-link](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html#cli-quick-configuration) beschrieben, scheitert an den Berechtigungen.
