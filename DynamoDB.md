@@ -1,3 +1,27 @@
+# DynamoDB setup
+## AWS Management Console
+1. Services -> IAM -> Roles -> Rolle, welches im AWS lambda eingetragen wurde
+1. Attach policies: AmazonDynamoDBFullAccess -> Attach policy
+1. Services -> DynamoDB -> Create table
+1. Create table:
+  - name: hypershopData
+  - Primary key: id (String)
+
+# Java
+## Model
+Die zu speichernden Models (`ShoppingList`, `Recipe`) erhalten jeweils eine Methode zum Serialisieren in bytes und eine Methode zum Deserialisieren. Die serialisierten Objekte können anschließend direkt in der DynamoDB gespeichert werden.
+
+## Handler
+Der `HypershopStreamHandler` erhält für alle verwendeten Datenbank-Tabellen einen `.withTableName("...")` Aufruf.
+### Laden
+Die persistenten Daten aus der Datenbank werden durch den `AttributesManager` und einem Aufruf von `getPersistentAttributes` geladen.
+### Speichern
+Beim Speichern eines Objektes werden zunächst die persistenten Daten geladen. Anschließend werden die zu speichernden Daten zu den geladenen Daten hinzugefügt; die Daten werden im `AttributesManager` gesetzt und mit `savePersistentAttributes` wieder zurückgespeichert.
+
+# Datenbankstruktur
+Da die Models in Form von Bytes direkt in die Datenbank gespeichert werden entspricht die Struktur auf logischer Ebene den Beziehungen der Models. Dabei werden die Models mit einer eindeutigen user-id verknüpft. Die genaue Struktur in der Datenbank ist durch die hohe Abstraktionsschicht des `AttributesManager` nicht ersichtlich. 
+
+
 # Erste Versuche
 ## 1. DynamoDB auf localhost
 ### 1.1 Installieren von AWS-cli
