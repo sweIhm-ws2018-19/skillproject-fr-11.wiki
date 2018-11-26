@@ -22,7 +22,7 @@ Beim Speichern eines Objektes werden zunächst die persistenten Daten geladen. A
 Da die Models in Form von Bytes direkt in die Datenbank gespeichert werden entspricht die Struktur auf logischer Ebene den Beziehungen der Models. Dabei werden die Models mit einer eindeutigen user-id verknüpft. Die genaue Struktur in der Datenbank ist durch die hohe Abstraktionsschicht des `AttributesManager` nicht ersichtlich. 
 
 
-# Erste Versuche
+# Alternativansatz Datenbank
 ## 1. DynamoDB auf localhost
 ### 1.1 Installieren von AWS-cli
 
