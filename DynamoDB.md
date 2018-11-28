@@ -23,6 +23,7 @@ Da die Models in Form von Bytes direkt in die Datenbank gespeichert werden entsp
 
 # ModelService - Service für Kommunikation mit Datenbank
 save(Object o): Das übergebene Objekt o wird in Binarcode umgewandelt und in der Datenbank abgespeichert.
+
 get(String key, Class clazz): Über das Datenbankfeld "key" wird hier ein Objekt aus der Datenbank geladen und in die Klasse "clazz" umgewandelt.
 
 # Alternativansatz Datenbank
