@@ -21,6 +21,9 @@ Beim Speichern eines Objektes werden zunächst die persistenten Daten geladen. A
 # Datenbankstruktur
 Da die Models in Form von Bytes direkt in die Datenbank gespeichert werden entspricht die Struktur auf logischer Ebene den Beziehungen der Models. Dabei werden die Models mit einer eindeutigen user-id verknüpft. Die genaue Struktur in der Datenbank ist durch die hohe Abstraktionsschicht des `AttributesManager` nicht ersichtlich. 
 
+# ModelService - Service für Kommunikation mit Datenbank
+save(Object o): Das übergebene Objekt o wird in Binarcode umgewandelt und in der Datenbank abgespeichert.
+get(String key, Class clazz): Über das Datenbankfeld "key" wird hier ein Objekt aus der Datenbank geladen und in die Klasse "clazz" umgewandelt.
 
 # Alternativansatz Datenbank
 ## 1. DynamoDB auf localhost
