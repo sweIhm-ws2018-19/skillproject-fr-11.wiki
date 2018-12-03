@@ -5,6 +5,8 @@ Der Alexa Skill "Hypershop" soll eine Einkaufsliste speziell für Lebensmittel b
 ## Prototyp
 https://getstoryline.com/shared/projects/756e6a6240d1118e16af1116c7edfddf30991504
 
+![image](https://user-images.githubusercontent.com/43847839/49405438-b02e3f80-f752-11e8-8b64-286b59476bc4.png)
+
 ## Anwendungsfalldiagramm
 ![swe](https://user-images.githubusercontent.com/43847839/48301408-1924ed80-e4ee-11e8-96b2-570213801ba4.png)
 
