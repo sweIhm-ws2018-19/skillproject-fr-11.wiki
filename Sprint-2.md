@@ -7,4 +7,4 @@ Insbesondere wird dabei auf die Möglichkeit eingegangen, Rezepte anzulegen, aus
 ![swe sprint 2](https://user-images.githubusercontent.com/43847839/49856506-40722180-fdf0-11e8-9084-78d112095e8e.png)
 
 # Fachklassendiagramm
-![fachklassendiagramm](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-11/96d9891701a13fa3c84b4e676ec7d52c7e4d3e3e/04-Sprint2/class-diagram.png)
+[![fachklassendiagramm](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-11/master/04-Sprint2/class-diagram.png)](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-11/master/04-Sprint2/class-diagram.png)
