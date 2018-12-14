@@ -3,5 +3,6 @@
   * [Sprints](https://github.com/sweIhm-ws2018-19/skillproject-fr-11/wiki/sprints)
     * [Sprint 1](https://github.com/sweIhm-ws2018-19/skillproject-fr-11/wiki/Sprint-1)
     * [Sprint 2](https://github.com/sweIhm-ws2018-19/skillproject-fr-11/wiki/Sprint-2)
+    * [Sprint 3](https://github.com/sweIhm-ws2018-19/skillproject-fr-11/wiki/Sprint-3)
   * [DynamoDB](https://github.com/sweIhm-ws2018-19/skillproject-fr-11/wiki/DynamoDB)
 * [Aufgaben](https://github.com/sweIhm-ws2018-19/skillproject-fr-11/wiki/Aufgaben)
