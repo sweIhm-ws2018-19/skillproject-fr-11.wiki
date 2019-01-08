@@ -9,3 +9,6 @@ Das Ziel des dritten Sprints ist, den Skill auf Randfälle zu testen und vorhand
 - Abhängig von Inhalt im Stack reagieren Handler unterschiedlich 
 z.B.: AddIngredientIntentHandler fügt Zutaten der Einkaufsliste hinzu, wenn Stack leer, ansonsten dem Rezept hinzu das sich im Stack befindet
 - Über Befehl "Zurück" wird der Stack geleert und damit die Ebene "Rezept bearbeiten" verlassen (popContext)
+
+# Fachklassendiagramm
+[![fachklassendiagramm](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-11/master/05-Sprint3/class-diagram.png)](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-11/master/05-Sprint3/class-diagram.png)
