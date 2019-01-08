@@ -11,4 +11,11 @@ z.B.: AddIngredientIntentHandler fügt Zutaten der Einkaufsliste hinzu, wenn Sta
 - Über Befehl "Zurück" wird der Stack geleert und damit die Ebene "Rezept bearbeiten" verlassen (popContext)
 
 # Fachklassendiagramm
+### Übersicht
+[![fachklassendiagramm_ubersicht](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-11/master/05-Sprint3/class-overview.png)](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-11/master/05-Sprint3/class-overview.png)
+
+### Detailansicht
 [![fachklassendiagramm](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-11/master/05-Sprint3/class-diagram.png)](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-11/master/05-Sprint3/class-diagram.png)
+
+### ShoppingListService - Klasse
+[![fachklassendiagramm](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-11/master/05-Sprint3/class-shoppinglist.png)](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-11/master/05-Sprint3/class-shoppinglist.png)
